@@ -15,5 +15,5 @@ Pod::Spec.new do |s|
   s.swift_version          = '5.7'
 
   s.dependency 'Capacitor'
-  s.dependency 'ScanditIdVoidedDetection', '= 8.7.5'
+  s.dependency 'ScanditIdVoidedDetection', '= 8.7.6'
 end
